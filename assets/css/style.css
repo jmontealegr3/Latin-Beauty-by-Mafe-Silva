@@ -120,12 +120,25 @@ section + section{ border-top:1px solid var(--border); }
 .section-head p{ color:var(--text-soft); font-size:var(--fs-sub); margin:0; font-family:var(--display); font-style:italic; font-weight:500; }
 
 /* ---------- hero ---------- */
-.hero{ position:relative; padding:clamp(56px,10vw,110px) 0 clamp(64px,9vw,100px); background:radial-gradient(120% 140% at 82% -10%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%), var(--surface); }
-.hero h1{ margin-top:14px; font-size:var(--fs-h1); max-width:16ch; }
-.hero .sub{ margin-top:20px; max-width:52ch; color:var(--text-soft); font-size:var(--fs-sub); font-family:var(--body); font-style:normal; }
+.hero{
+  position:relative;
+  min-height:clamp(560px, 92vh, 840px);
+  display:flex;
+  align-items:center;
+  padding:clamp(96px,14vw,140px) 0 clamp(64px,9vw,100px);
+  background:
+    linear-gradient(100deg, rgba(19,15,12,0.88) 0%, rgba(19,15,12,0.72) 38%, rgba(19,15,12,0.38) 68%, rgba(19,15,12,0.18) 100%),
+    linear-gradient(0deg, rgba(19,15,12,0.55), rgba(19,15,12,0.1) 40%),
+    url('../hero-balayage.jpg') center 18% / cover no-repeat;
+}
+.hero .wrap{ position:relative; z-index:1; }
+.hero .eyebrow{ color:#E7B8BD; }
+.hero h1{ margin-top:14px; font-size:var(--fs-h1); max-width:16ch; color:#F8F1E9; }
+.hero .sub{ margin-top:20px; max-width:52ch; color:rgba(248,241,233,0.82); font-size:var(--fs-sub); font-family:var(--body); font-style:normal; }
 .cta-row{ display:flex; gap:14px; margin-top:32px; flex-wrap:wrap; }
 .btn{ font-family:var(--body); font-weight:700; font-size:0.95rem; padding:15px 28px; border-radius:999px; border:1px solid transparent; display:inline-flex; align-items:center; gap:8px; cursor:pointer; }
-.btn-primary{ background:var(--accent); color:var(--paper); }
+.btn-primary{ background:var(--rose); color:#241318; }
+.hero .btn-ghost{ border-color:rgba(248,241,233,0.4); color:#F8F1E9; background:rgba(19,15,12,0.15); }
 .btn-ghost{ border-color:var(--border); color:var(--text); background:transparent; }
 
 /* ---------- value prop ---------- */
