@@ -144,6 +144,10 @@ section + section{ border-top:1px solid var(--border); }
 /* ---------- value prop ---------- */
 .value-prop p{ max-width:62ch; color:var(--text-soft); font-size:var(--fs-sub); font-family:var(--body); font-style:normal; margin:0; }
 .value-prop strong{ color:var(--text); font-weight:700; }
+.stats-row{ display:flex; gap:clamp(28px,6vw,72px); margin-top:36px; flex-wrap:wrap; }
+.stat{ display:flex; flex-direction:column; gap:4px; }
+.stat-num{ font-family:var(--display); font-weight:600; font-size:clamp(2rem,1.5rem+2.2vw,2.9rem); color:var(--accent); line-height:1; }
+.stat-label{ font-size:0.85rem; color:var(--text-soft); max-width:20ch; }
 
 /* ---------- cards ---------- */
 .cards{ display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--border); border:1px solid var(--border); border-radius:16px; overflow:hidden; }
