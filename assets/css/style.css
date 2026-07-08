@@ -201,7 +201,11 @@ table.svc a{ font-weight:700; color:var(--accent-ink); font-size:0.85rem; }
 .team-card{ border:1px solid var(--border); border-radius:16px; padding:28px; background:var(--surface); }
 .team-card .role{ color:var(--accent-ink); font-weight:700; font-size:0.85rem; margin-top:4px; }
 .team-card p{ color:var(--text-soft); font-size:0.92rem; }
-.team-placeholder{ border:1px dashed var(--border); border-radius:16px; padding:28px; color:var(--text-soft); font-size:0.9rem; display:flex; align-items:center; justify-content:center; text-align:center; }
+
+.team-grid-single{ grid-template-columns:minmax(0,380px); justify-content:center; }
+.team-card-photo{ padding:0; overflow:hidden; }
+.team-card-photo img{ width:100%; aspect-ratio:4/5; object-fit:cover; }
+.team-card-photo .team-card-body{ padding:24px 28px 28px; }
 
 @media (max-width:860px){
   .cards{ grid-template-columns:1fr; }
