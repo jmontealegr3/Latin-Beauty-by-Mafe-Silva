@@ -157,6 +157,12 @@ section + section{ border-top:1px solid var(--border); }
 .card p{ color:var(--text-soft); margin:0; font-size:0.96rem; }
 .card a{ margin-top:auto; font-weight:700; font-size:0.88rem; color:var(--accent-ink); }
 
+.card-photo{ padding:0; }
+.card-photo .card-body{ padding:24px clamp(20px,3vw,28px) clamp(24px,3vw,28px); display:flex; flex-direction:column; gap:14px; flex:1; }
+.card-media{ position:relative; }
+.card-media img{ width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
+.card-media .num{ position:absolute; top:14px; left:14px; width:32px; height:32px; border-radius:50%; background:rgba(20,16,13,0.55); display:flex; align-items:center; justify-content:center; font-style:normal; font-size:0.9rem; color:#F6ECE2; }
+
 /* ---------- gallery grid ---------- */
 .gallery-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
 .gallery-grid a{ display:block; border-radius:12px; overflow:hidden; border:1px solid var(--border); aspect-ratio:3/4; }
